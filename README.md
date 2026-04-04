@@ -27,7 +27,7 @@ A modern **Python-based Smart Media Player** with playlist management, shuffle m
 ![Main UI](screenshots/main_ui.png)
 
 ### Song Analytics
-![Analytics](screenshots/analytics.png)
+![Analytics](screenshots/analytics.png.png)
 
 ---
 
